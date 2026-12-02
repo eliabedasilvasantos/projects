@@ -1,0 +1,2 @@
+demo-parser==1.0
+demo-logger==2.1
