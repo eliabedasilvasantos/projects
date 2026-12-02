@@ -1,0 +1,5 @@
+timestamp,client,domain,rcode
+2026-01-01T12:00:09+00:00,192.0.2.8,portal.example,NOERROR
+2026-01-01T12:01:05+00:00,192.0.2.8,missing.example,NXDOMAIN
+2026-01-01T12:01:14+00:00,192.0.2.8,other.example,TIMEOUT
+2026-01-01T12:01:29+00:00,192.0.2.8,portal.example,NOERROR
