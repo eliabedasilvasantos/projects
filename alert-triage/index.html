@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de triagem</title>
+<h1>Painel de triagem de alertas</h1>
+<form id="filters">
+  <label>Conta ou IP <input name="value"></label>
+  <label>De (UTC ISO 8601) <input name="since" placeholder="2026-01-01T12:00:00+00:00"></label>
+  <label>Até (UTC ISO 8601) <input name="until"></label>
+  <button>Filtrar</button>
+</form>
+<p id="feedback" role="status"></p>
+<main id="alerts"></main>
+<script src="/ui.js" defer></script>
+</html>
