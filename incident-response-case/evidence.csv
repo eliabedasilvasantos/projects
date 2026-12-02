@@ -1,0 +1,6 @@
+timestamp,source,event
+2026-01-01T12:00:00+00:00,auth,sucesso de ana por chave
+2026-01-01T12:01:00+00:00,auth,maria falha de senha 1
+2026-01-01T12:02:00+00:00,auth,maria falha de senha 2
+2026-01-01T12:03:00+00:00,auth,maria falha de senha 3
+2026-01-01T12:04:00+00:00,triage,analista abre o caso
